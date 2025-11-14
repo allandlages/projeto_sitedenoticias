@@ -1,0 +1,259 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100%;
+    font-family: "Open Sans";
+    background: #fff url('../imagens/fundo.png') repeat-x;
+}
+
+.clear{
+    clear: both;
+}
+
+#container, .container{
+    
+    width: 100%;
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+#topo{
+    height: 170px;
+    background: url('../imagens/detalhe-topo.png') no-repeat right top;
+    padding-top: 25px;
+}
+
+.logo{
+    text-indent: -3000px;
+    width: 152px;
+    height: 66px;
+    background: url('../imagens/logo.png') no-repeat center;
+}
+
+a:link, a:visited{
+    color: #b10333;
+    padding: 2px;
+}
+
+a:hover{
+    color: #e50040;
+}
+
+ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#topo ul{
+    margin-top: 30px;
+    background: #a5173f;
+    float: left;
+}
+
+#topo ul li{
+    float: left;
+}
+
+#topo ul a{
+    font-size: 0.9em;
+    display: block;
+    padding: 0.5em 1.5em;
+    line-height: 2.1em;
+    text-decoration: none;
+    color: #fff;
+    background: url('../imagens/divisor.png') no-repeat left center;
+
+}
+
+#topo ul .primeiro a{ /*essa classe serve para ocultar a divisória aplicada no primeiro link do menu*/
+    background: none;
+}
+
+#topo ul a:hover{
+    color: #69001d;
+}
+
+body.home #navegacao a#home,
+body.brasil #navegacao a#brasil,
+body.internacional #navegacao a#internacional,
+body.economia #navegacao a#economia,
+body.saude #navegacao a#saude,
+body.ciencia #navegacao a#ciencia,
+body.fotos #navegacao a#fotos {
+    color: #fff;
+    background: #de003e;
+    cursor: text;
+}
+
+#conteudo{
+    margin-top: 60px;
+}
+
+#lateral{
+    width: 100%;
+    max-width: 180px;
+    float: left;
+    margin: 0 0 20px -750px;/*Manipulando o conteudo lateral para posicionar à esquerda com margens*/
+}
+
+#primario{
+    
+    width: 100%;
+    max-width: 270px;
+    float: left;
+    margin: 0 0 20px 195px;/*15px de margem esquerda para o espaçamento*/
+}
+
+/*Configuração do laytout para outras páginas do site*/
+#duas-colunas #primario{
+    width: 100%;
+    max-width: 555px;
+}
+
+
+#uma-coluna #primario{
+    width: 100%;
+    max-width: 780px;
+   
+}
+
+#secundario{
+    width: 100%;
+    max-width: 270px;
+    float: left;
+    margin: 0 0 20px 15px;/*15px de margem esquerda para o espaçamento*/
+}
+
+.caixa{
+    margin: 10px 0;
+    padding: 5px ;
+    background: #f3f3f3 url('../imagens/fundo-caixa.png');
+}
+
+h2{
+    font-size: 1em;
+    background: #294c71;
+    color: #fff;
+    padding: 5px;
+}
+
+.caixa-conteudo{
+    background: #fff;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+.caixa-conteudo p{
+    font-size: 0.8em;
+}
+
+#lateral ul a{
+    font-size: 0.9em;
+    padding: 3px;
+    display: block;
+    line-height: 30px;
+    color: #000;
+    text-decoration: none;
+    border-bottom: 1px solid #f3f3f3;
+}
+
+#lateral ul a:hover{
+    padding-left: 20px;
+    background: #f9f9f9 url('../imagens/marcador.png') no-repeat left center;
+    color: #a1a1a1;
+}
+
+label{
+    display: block;
+    
+}
+
+input{
+    width: 125px;
+    font-size: 0.8em;
+    background-color: #fff;
+    cursor: pointer;
+    padding: 3px;
+    margin-top: 3px;
+}
+
+input.submit{
+    width: 80px;
+    color: #fff;
+    background-color: #b10333;
+    border: 2px solid #870529;
+    padding: 5px;
+}
+
+img.imagem-principal{
+    width: 98%;
+    border: 3px solid #dfdfdf;
+}
+
+h3{
+    text-transform: uppercase;
+    display: inline;
+    font-size: 0.8em;
+    padding: 3px;
+}
+
+.destaques h3{
+    background: #b10333;
+    color: #fff;
+}
+
+.entrevista h3{
+    background: #de003e;
+}
+
+.caixa-conteudo ul li{
+    padding: 2px;
+    border-bottom: 1px solid #ccc;
+    height: 65px;
+}
+
+.caixa-conteudo ul li a img{
+    float: left;
+    margin: 5px;
+}
+
+.caixa-conteudo ul li a{
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.caixa-conteudo ul li a h3{
+    font-size: 0.9em;
+    padding: 0;
+    color: #3e7ab9;
+}
+
+.caixa-conteudo ul li a p{
+    font-size: 0.8em;
+    color: #000;
+}
+
+.caixa-conteudo ul li:hover{
+    background: #eee;
+    cursor: pointer;
+}
+
+
+
+#container-rodape{
+    background: #294c71;
+    padding: 20px;
+}
+
+#rodape{
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    color: #fff;
+}
